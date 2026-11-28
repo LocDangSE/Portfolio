@@ -30,7 +30,7 @@ the same kind of result the billing platform produces for a fee.
 
 | | |
 |---|---|
-| Fonts | Archivo (display), IBM Plex Sans (body), IBM Plex Mono (data), Noto Sans JP (Japanese line) from Google Fonts |
+| Fonts | Archivo (display), IBM Plex Sans (body), IBM Plex Mono (data) from Google Fonts |
 | Themes | Light and dark, following the system setting, with a manual toggle that is remembered |
 | Layout | Responsive from 320 px phones to wide desktops, no horizontal scrolling |
 
