@@ -3,6 +3,8 @@
 Personal portfolio of **Dang Pham Xuan Loc**, a .NET backend developer in Ho Chi Minh City working on
 Clean Architecture and Domain-Driven Design for a container-terminal billing platform.
 
+**Live site: <https://portfolio-locdang637.vercel.app>**
+
 The site is plain HTML, CSS and JavaScript with no framework and no build step, deployed as a static site on
 [Vercel](https://vercel.com).
 
@@ -171,13 +173,12 @@ There are no dependencies to install; the scripts fetch their tools with `npx`.
 
 ### Link previews (Open Graph image)
 
-Once the site has its final domain, add a 1200 × 630 PNG at `public/assets/og.png` and these tags to the
-`<head>` of `index.html`:
+The canonical URL and `og:url` already point to `https://portfolio-locdang637.vercel.app/`; update both in
+`index.html` if the domain changes. To get an image in link previews, add a 1200 × 630 PNG at
+`public/assets/og.png`, add this tag to the `<head>` of `index.html`:
 
 ```html
-<link rel="canonical" href="https://YOUR-DOMAIN/">
-<meta property="og:url" content="https://YOUR-DOMAIN/">
-<meta property="og:image" content="https://YOUR-DOMAIN/assets/og.png">
+<meta property="og:image" content="https://portfolio-locdang637.vercel.app/assets/og.png">
 ```
 
 and change `twitter:card` to `summary_large_image`.

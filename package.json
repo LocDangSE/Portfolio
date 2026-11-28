@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/LocDangSE/Portfolio.git"
   },
-  "homepage": "https://github.com/LocDangSE/Portfolio#readme",
+  "homepage": "https://portfolio-locdang637.vercel.app",
   "engines": {
     "node": ">=18"
   },
