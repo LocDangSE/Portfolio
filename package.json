@@ -1,0 +1,20 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Dang Pham Xuan Loc, a static site deployed on Vercel.",
+  "author": "Dang Pham Xuan Loc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LocDangSE/Portfolio.git"
+  },
+  "homepage": "https://github.com/LocDangSE/Portfolio#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "npx --yes serve@14 public -l 3000",
+    "deploy:preview": "npx --yes vercel@latest",
+    "deploy": "npx --yes vercel@latest --prod"
+  }
+}
